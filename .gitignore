@@ -1,0 +1,9 @@
+# NEVER commit your real API key
+config.json
+
+# OS / editor noise
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
